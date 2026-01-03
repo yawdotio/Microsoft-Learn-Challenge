@@ -1,0 +1,10 @@
+{
+    "subscription_id": "YOUR_SUBSCRIPTION_ID",
+    "resource_group": "YOUR_RESOURCE_GROUP",
+    "workspace_name": "YOUR_WORKSPACE_NAME",
+    "region": "eastus",
+    "compute_name": "gpu-cluster",
+    "vm_size": "Standard_NC6s_v3",
+    "min_nodes": 0,
+    "max_nodes": 4
+}
